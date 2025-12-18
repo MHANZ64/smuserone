@@ -1,1 +1,2 @@
-# smuserone
+# smuserone 
+print("first commit")
